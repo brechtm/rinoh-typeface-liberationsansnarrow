@@ -1,0 +1,7 @@
+.idea/
+.venv/
+*.pyc
+*~
+/build
+/dist
+/rinoh_typeface_liberationsansnarrow.egg-info
